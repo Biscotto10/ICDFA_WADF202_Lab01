@@ -1,0 +1,31 @@
+# SHA-256 / MD5 of every recovered file stored in this repository
+# Computed at packaging time (2026-12-05) from the files exactly as submitted.
+# Format of the first block: <sha256>  <path>   (usable with sha256sum -c)
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  recovered/_failed_attempts/INCOME_blkcat_0bytes.xls
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  recovered/_failed_attempts/INCOME_icat_0bytes.xls
+db0dddb6313bed41b24c8d346eebb013c85b00020792c9e344b14e9a676e4bad  recovered/autopsy/Income.xls
+7eefeb4187bb551f366da33bcab5b7224f905bb98f37797c28f183f72aec2e99  recovered/icat/Billing_Letter.doc
+109048540a0a1a452f9346522a325219b471eae41b85a6298890e94ae750b965  recovered/icat/Regrets.doc
+51b981e09b72739fac67c2d0124a2603cae8c35e075f5e2f66fbad03d53afcc0  recovered/icat/confirmation.txt
+341065f2c3c2168e246aa9a346439dfa4e6e4c55de4b1b8ecc78e4b83206545f  recovered/icat/letter1.txt
+7eefeb4187bb551f366da33bcab5b7224f905bb98f37797c28f183f72aec2e99  recovered/tsk_recover/Billing Letter.doc
+e0e66e37079c0e429c7ad8436adc68276a71f2b51be2ccda5392ece9ef416809  recovered/tsk_recover/Client Info.mdb
+8d7cd7204d3dae161a8fa879e184865b3bc4a57a4e688abd522a9ff03f62252d  recovered/tsk_recover/Income.xls
+109048540a0a1a452f9346522a325219b471eae41b85a6298890e94ae750b965  recovered/tsk_recover/Regrets.doc
+51b981e09b72739fac67c2d0124a2603cae8c35e075f5e2f66fbad03d53afcc0  recovered/tsk_recover/confirmation.txt
+341065f2c3c2168e246aa9a346439dfa4e6e4c55de4b1b8ecc78e4b83206545f  recovered/tsk_recover/letter1.txt
+
+# MD5
+d41d8cd98f00b204e9800998ecf8427e  recovered/_failed_attempts/INCOME_blkcat_0bytes.xls
+d41d8cd98f00b204e9800998ecf8427e  recovered/_failed_attempts/INCOME_icat_0bytes.xls
+f131435398e7402160c24d2ac58f252f  recovered/autopsy/Income.xls
+9fe241d0dde27e83442010b3eee5ad32  recovered/icat/Billing_Letter.doc
+ebcfbf22bdf81a60f6a16709d30c1dad  recovered/icat/Regrets.doc
+18e391549e4a8bc990b264f590fb33bb  recovered/icat/confirmation.txt
+49f68104660a091a4c015e86f3151237  recovered/icat/letter1.txt
+9fe241d0dde27e83442010b3eee5ad32  recovered/tsk_recover/Billing Letter.doc
+eccbad3940b179265dc597b793576770  recovered/tsk_recover/Client Info.mdb
+6a2e65afc5af4fc5f9da2859df134eac  recovered/tsk_recover/Income.xls
+ebcfbf22bdf81a60f6a16709d30c1dad  recovered/tsk_recover/Regrets.doc
+18e391549e4a8bc990b264f590fb33bb  recovered/tsk_recover/confirmation.txt
+49f68104660a091a4c015e86f3151237  recovered/tsk_recover/letter1.txt

@@ -1,0 +1,10 @@
+# Never commit the original forensic image (large, and not to be submitted)
+*.dd
+*.E01
+*.raw
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+# Autopsy lock files
+write.lock
